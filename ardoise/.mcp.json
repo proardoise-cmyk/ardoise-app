@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ardoise": {
+      "type": "http",
+      "url": "https://ardoise.pro-ardoise.workers.dev/mcp"
+    }
+  }
+}

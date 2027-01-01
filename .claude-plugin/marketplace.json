@@ -1,0 +1,14 @@
+{
+  "name": "ardoise",
+  "description": "Le plug-in d'Ardoise",
+  "owner": {
+    "name": "Ardoise"
+  },
+  "plugins": [
+    {
+      "name": "ardoise",
+      "source": "./ardoise",
+      "description": "Tes cours dans Claude : sept skills de révision et le connecteur Ardoise, pour lire, ranger et noter."
+    }
+  ]
+}

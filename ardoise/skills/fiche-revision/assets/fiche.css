@@ -1,0 +1,178 @@
+/* ===== Feuille de style « fiche de révision » (style affiche, A4, 2 pages) =====
+   Modèle : « FICHE DE REVISION CHAPITRE 3 – Les ondes mécaniques » (Canva).
+   Polices d'origine : Gagalin (titres), Lazydog (sous-titres), Open Sans Bold (texte).
+   Équivalents libres embarqués : Lilita One, Patrick Hand SC, Open Sans. */
+
+@font-face { font-family: 'Titre';  src: url('fonts/LilitaOne-Regular.ttf'); }
+@font-face { font-family: 'Marker'; src: url('fonts/PatrickHandSC-Regular.ttf'); }
+@font-face { font-family: 'Texte';  src: url('fonts/OpenSans-Variable.ttf'); font-weight: 300 800; }
+
+/* Ces polices n'ont pas tous les petits signes : ⁻ manque partout, ₂ et ⁺ manquent aux titres. Sans autre
+   consigne, le navigateur les prend dans Times New Roman, si fine que « mol⁻¹ » se lit « mol¹ ». Segoe UI, la
+   police de Windows, les a dans la bonne épaisseur : elle finit chaque liste, après `sans-serif`, pour ne donner
+   que ces signes-là. */
+
+@page { size: A4; margin: 0; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #fff; }
+body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+
+:root {
+  --vert: #32620e;    /* DÉFINITIONS            */
+  --rose: #d52591;    /* LES FORMULES           */
+  --bleu: #1c14cd;    /* MÉTHODE                */
+  --orange: #ff914d;  /* VALEURS À CONNAÎTRE    */
+  --rouge: #ff3131;   /* valeurs / constantes   */
+  --brun: #3f1f12;    /* ombre des termes       */
+  --gris: #8a8a8a;
+}
+
+/* ---------- Page ---------- */
+.page {
+  width: 210mm; height: 297mm; padding: 6mm 6.5mm 6mm;
+  display: flex; flex-direction: column; gap: 3mm;
+  font-family: 'Texte', 'Open Sans', sans-serif, 'Segoe UI'; font-weight: 700;
+  font-size: 10pt; line-height: 1.32; color: #000;
+  page-break-after: always; break-after: page; overflow: hidden;
+}
+.page:last-child { page-break-after: auto; break-after: auto; }
+.rangee { display: flex; gap: 3mm; min-height: 0; }
+.col    { display: flex; flex-direction: column; gap: 3mm; min-width: 0; }
+.grow   { flex: 1 1 auto; }
+
+/* ---------- Cadre (boîte à bordure noire) ---------- */
+.cadre { border: 0.9mm solid #000; padding: 3mm 3.2mm; min-width: 0; }
+.cadre.centre { text-align: center; }
+.cadre.sans-padding { padding: 0; }
+
+/* ---------- Titre de fiche (page 1) ---------- */
+.entete {
+  position: relative; text-align: center; padding: 3.5mm 0 3mm; margin-bottom: 1mm;
+}
+.entete::before, .entete::after {            /* angles décoratifs, en haut */
+  content: ''; position: absolute; top: -1mm; width: 17mm; height: 14mm;
+  border: 0 double #000; border-width: 1.6mm 0 0 1.6mm;
+}
+.entete::before { left: -1mm; }
+.entete::after  { right: -1mm; border-width: 1.6mm 1.6mm 0 0; }
+.entete h1 {
+  font-family: 'Titre', sans-serif, 'Segoe UI Black'; font-weight: 400; font-size: 22pt; margin: 0;
+  text-transform: uppercase; letter-spacing: .3pt; text-decoration: underline; text-decoration-thickness: .5mm;
+}
+.entete h2 {
+  font-family: 'Titre', sans-serif, 'Segoe UI Black'; font-weight: 400; font-size: 15pt; margin: 1.2mm 0 0;
+  text-transform: uppercase; letter-spacing: .3pt;
+}
+.entete .reglage { height: 1.2mm; }
+/* titre de page 2 : plus petit, sans angles */
+.entete.mini::before, .entete.mini::after { display: none; }
+.entete.mini { padding: 0; margin: 0; }
+.entete.mini h1 { font-size: 15pt; }
+
+/* ---------- Répartition verticale (remplir la page) ---------- */
+.repartis { display: flex; flex-direction: column; justify-content: space-between; }
+.etire { flex: 1 1 0; display: flex; flex-direction: column; justify-content: space-around; }
+.centre-v { display: flex; align-items: center; }
+
+/* ---------- Titres de section (Lazydog) ---------- */
+.titre {
+  font-family: 'Marker', 'Titre', sans-serif, 'Segoe UI Black'; font-weight: 400;
+  font-size: 18pt; line-height: 1.05; text-align: center; text-transform: uppercase;
+  letter-spacing: .6pt; margin: 0 0 2.2mm; text-shadow: .45mm .45mm 0 rgba(0,0,0,.55);
+  -webkit-text-stroke: .25mm currentColor;
+}
+.titre.vert   { color: var(--vert); }
+.titre.rose   { color: var(--rose); }
+.titre.bleu   { color: var(--bleu); }
+.titre.orange { color: var(--orange); }
+
+/* ---------- Terme défini (Gagalin, souligné, ombre brune) ---------- */
+.terme {
+  font-family: 'Titre', sans-serif, 'Segoe UI Black'; font-weight: 400; font-size: 11.5pt; text-align: center;
+  text-transform: uppercase; text-decoration: underline; text-decoration-thickness: .35mm;
+  text-underline-offset: .8mm; margin: 3mm 0 1.2mm; letter-spacing: .2pt;
+  text-shadow: .3mm .3mm 0 var(--brun);
+}
+.terme:first-child { margin-top: 0; }
+.def { text-align: center; margin: 0 0 1mm; }
+.def.gauche, .gauche { text-align: left; }
+.justifie { text-align: justify; }
+
+/* ---------- Colonnes côte à côte (`.cote`, posé par Ardoise) ---------- */
+/* Celles qui commencent par un titre partent du haut, leurs titres sur la même ligne. La règle est ici, et pas dans
+   la source de chaque fiche : une fiche déjà enregistrée en profite aussi. */
+.cote > div:has(> .terme:first-child) { align-self: baseline; }
+
+/* ---------- Listes à puces (page 2) ---------- */
+ul.puces { margin: 0; padding-left: 4.5mm; text-align: justify; }
+ul.puces li { margin: 0 0 3.2mm; padding-left: 1mm; }
+ul.puces li::marker { content: '• '; font-size: 11pt; }
+
+/* ---------- Encadrés colorés (formules) ---------- */
+.encadre { border: .45mm solid; border-radius: 3mm; padding: 2mm 2.6mm; background: #fff; text-align: center; }
+.encadre.rouge  { border-color: var(--rouge); }
+.encadre.rose   { border-color: #ff66c4; }
+.encadre.orange { border-color: var(--orange); }
+.encadre.bleu   { border-color: #5aa0ff; }
+.encadre.vert   { border-color: #6aa84f; }
+.encadre.gris   { border-color: #b9b9b9; }
+.encadre .nom   { font-weight: 600; font-size: 7.5pt; color: #333; margin-bottom: 1mm; }
+
+/* ---------- Formules (KaTeX) ---------- */
+.formule { font-size: 14pt; font-weight: 400; margin: 1.5mm 0; text-align: center; }
+.formule.grande { font-size: 19pt; }
+.formule .katex { font-size: 1em; }
+.annotation { margin-top: 1.5mm; font-size: 7pt; font-weight: 600; color: #555; line-height: 1.15; }
+.ligne-formule { display: flex; align-items: center; gap: 3mm; margin: 2mm 0; }
+.ligne-formule .formule { flex: 1; margin: 0; }
+.ligne-formule .legende { font-size: 8.5pt; line-height: 1.15; }
+
+/* ---------- Valeurs à connaître ---------- */
+.valeur { display: flex; align-items: center; gap: 2.5mm; margin: 2.8mm 0; }
+.valeur .pointe { flex: 0 0 9mm; height: 5mm; }
+.valeur .txt { color: var(--rouge); font-size: 11.5pt; font-weight: 700; }
+.valeur .txt .katex { font-weight: 400; }
+.rouge { color: var(--rouge); }
+
+/* ---------- Mise en évidence ---------- */
+.important { font-weight: 800; }
+.tres-important { color: var(--rouge); }
+.mini { font-size: 8pt; }
+.note { font-size: 8pt; font-weight: 600; color: #444; }
+
+/* ---------- Tableaux ---------- */
+table.t { border-collapse: collapse; width: 100%; font-size: 8.5pt; text-align: center; }
+table.t th, table.t td { border: .35mm solid #000; padding: 1mm 1.6mm; }
+table.t th { background: #f1f1f1; font-weight: 800; }
+table.t td { font-weight: 600; }
+table.t td .katex { font-weight: 400; }
+
+table.t.large th, table.t.large td { padding: 3.2mm 2mm; font-size: 10pt; }
+.titre .katex { text-transform: none; }
+
+/* ---------- Figures ---------- */
+.fig { display: block; margin: 1.5mm auto; max-width: 100%; }
+.fig-legende { font-size: 6.5pt; font-weight: 600; color: #444; text-align: center; }
+svg text { font-family: 'Texte', sans-serif, 'Segoe UI'; }
+
+/* ---------- Code (NSI) ---------- */
+pre.code {
+  font-family: Consolas, 'Cascadia Mono', monospace; font-weight: 600; font-size: 8pt; line-height: 1.3;
+  background: #f4f4f6; border: .3mm solid #c9c9d6; border-left: 1.2mm solid var(--bleu);
+  border-radius: 1.5mm; padding: 1.6mm 2.2mm; margin: 1.5mm 0; white-space: pre; text-align: left; overflow: hidden;
+}
+code.c { font-family: Consolas, 'Cascadia Mono', monospace; font-weight: 700; background: #eef; padding: 0 .8mm; border-radius: .8mm; font-size: .95em; }
+
+/* ---------- Pastilles « piège » / « astuce » ---------- */
+.piege, .astuce {
+  border-radius: 2.5mm; padding: 1.6mm 2.4mm; margin: 2mm 0; font-size: 8.4pt; text-align: left;
+}
+.piege  { border: .45mm solid var(--rouge); background: #fff1f1; }
+.astuce { border: .45mm solid #6aa84f; background: #f1fbec; }
+.piege::before  { content: '⚠ Piège : '; color: var(--rouge); font-family: 'Titre'; font-weight: 400; }
+.astuce::before { content: '★ Astuce : '; color: var(--vert);  font-family: 'Titre'; font-weight: 400; }
+
+/* ---------- Pages à beaucoup de code (NSI) ---------- */
+.page.code-page pre.code { font-size: 10.2pt; line-height: 1.55; padding: 2.4mm 3mm; }
+.page.code-page.page-p2 pre.code { font-size: 9.8pt; line-height: 1.6; }
+.page.code-page.plein pre.code { font-size: 12pt; line-height: 1.6; }

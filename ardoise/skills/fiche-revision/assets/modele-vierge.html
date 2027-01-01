@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Fiche de révision — Chapitre N : TITRE</title>
+<link rel="stylesheet" href="{{ASSETS}}/katex/katex.min.css">
+<link rel="stylesheet" href="{{ASSETS}}/fiche.css">
+<script src="{{ASSETS}}/katex/katex.min.js"></script>
+<script src="{{ASSETS}}/katex/auto-render.min.js"></script>
+<script src="{{ASSETS}}/fiche.js"></script>
+</head>
+<body>
+
+<!-- ============ PAGE 1 : Définitions | Formules + Méthode + Valeurs ============ -->
+<section class="page">
+  <header class="entete">
+    <h1>Fiche de révision chapitre N :</h1>
+    <h2>Titre du chapitre</h2>
+  </header>
+
+  <div class="rangee grow">
+    <!-- Colonne gauche : DÉFINITIONS -->
+    <div class="cadre repartis" style="flex: 0 0 43%;">
+      <div class="titre vert" style="margin-bottom:0">Définitions :</div>
+
+      <div><div class="terme">Terme 1 :</div><p class="def">Définition exacte du cours.</p></div>
+      <div><div class="terme">Terme 2 :</div><p class="def">Définition exacte du cours.</p>
+        <!-- <svg class="fig" viewBox="0 0 200 70" width="85%"> … schéma … </svg> --></div>
+      <!-- … 5 à 7 termes -->
+    </div>
+
+    <!-- Colonne droite -->
+    <div class="col" style="flex: 1 1 0;">
+      <div class="cadre etire" style="flex-grow:1.35;">
+        <div class="titre rose">Les formules :</div>
+        <div class="encadre rouge">
+          <div class="formule grande">$x = \dfrac{a}{b}$</div>
+          <div class="annotation">grandeurs et unités</div>
+        </div>
+        <div class="formule">$y = a \times b$</div>
+      </div>
+
+      <div class="cadre etire" style="flex-grow:.8;">
+        <div class="titre bleu" style="font-size:14pt;">Méthode :</div>
+        <p class="def">Étapes de la méthode…</p>
+      </div>
+
+      <div class="cadre etire" style="flex-grow:1;">
+        <div class="titre orange" style="margin-bottom:0">Les valeurs à connaître :</div>
+        <div class="valeur"><svg class="pointe" viewBox="0 0 36 20"><path d="M2 8 h20 v-6 l12 8 -12 8 v-6 H2 z" fill="#fff" stroke="#111" stroke-width="1.6"/></svg>
+          <div class="txt">Constante : $c = 3{,}00\times10^{8}\ \mathrm{m\cdot s^{-1}}$</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PAGE 2 : second thème ============ -->
+<section class="page">
+  <header class="entete mini"><h1>Titre du second thème :</h1></header>
+
+  <div class="rangee" style="align-items: stretch; flex: 0 0 auto;">
+    <div class="cadre" style="flex: 1 1 0;">
+      <div class="titre orange">Partie A :</div>
+      <ul class="puces"><li>Point 1.</li><li>Point 2.</li></ul>
+    </div>
+    <div class="cadre" style="flex: 1 1 0;">
+      <div class="titre rose">Partie B :</div>
+      <ul class="puces"><li>Point 1.</li><li>Point 2.</li></ul>
+    </div>
+  </div>
+
+  <div class="cadre" style="flex: 1 1 0;"><!-- schémas, tableaux --></div>
+  <div class="cadre" style="flex: .8 1 0;"><!-- derniers points + formule --></div>
+</section>
+
+</body>
+</html>

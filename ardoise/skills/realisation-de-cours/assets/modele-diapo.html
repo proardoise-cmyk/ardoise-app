@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Chapitre N — Titre</title>
+<link rel="stylesheet" href="{{ASSETS}}/katex/katex.min.css">
+<link rel="stylesheet" href="{{ASSETS}}/cours.css">
+<script src="{{ASSETS}}/katex/katex.min.js"></script>
+<script src="{{ASSETS}}/katex/auto-render.min.js"></script>
+<script src="{{ASSETS}}/formules.js"></script>
+<style>@page { size: 280mm 157.5mm; margin: 0; }</style>
+</head>
+<body>
+
+<!-- 1. Titre du chapitre -->
+<section class="diapo"><div class="titre-chapitre">CHAPITRE N : TITRE DU CHAPITRE</div></section>
+
+<!-- 2. Rappel (une puce = une notion déjà vue) -->
+<section class="diapo">
+  <h1 class="t-rouge">RAPPEL</h1>
+  <ul>
+    <li>Rappel 1 avec le <span class="r">mot clé</span> en rouge gras.</li>
+    <li>Rappel 2.</li>
+  </ul>
+</section>
+
+<!-- 3. Définitions (liste des termes du chapitre) -->
+<section class="diapo">
+  <h1 class="t-rouge">Définitions :</h1>
+  <ul>
+    <li><span class="b">Terme</span> : définition mot pour mot du cours.</li>
+  </ul>
+</section>
+
+<!-- 4. Partie I, sous-partie A : texte à gauche, schéma à droite -->
+<section class="diapo">
+  <h1 class="t-rouge">I. Titre de la partie</h1>
+  <h2 class="t-vert">A. Titre de la sous-partie</h2>
+  <div class="deux">
+    <div>
+      <p>Texte avec <span class="r">valeur clé</span> et <span class="b">terme important</span>.</p>
+    </div>
+    <figure>
+      <!-- schéma : <svg>…</svg> ou <img src="…"> -->
+    </figure>
+  </div>
+</section>
+
+<!-- 5. Formule mise en avant -->
+<section class="diapo">
+  <h2 class="t-vert">B. Titre</h2>
+  <p>Phrase d'introduction :</p>
+  <div class="formule rouge">$$C = \dfrac{1}{f'}$$</div>
+  <p><span class="savoir">À savoir</span> : précision, unité (<span class="r">δ</span>).</p>
+</section>
+
+<!-- 6. Exercice d'application (titre noir souligné, corrigé en vert) -->
+<section class="diapo">
+  <h1 class="t-noir">Exercice d'application :</h1>
+  <p>1) Énoncé de la question.</p>
+  <p class="v">Corrigé : $x = \dfrac{a}{b} = 2{,}0$ <span class="vb">unité</span>.</p>
+</section>
+
+</body>
+</html>

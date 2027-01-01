@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Fiche de révision — Chapitre 3 : Les ondes mécaniques</title>
+<link rel="stylesheet" href="{{ASSETS}}/katex/katex.min.css">
+<link rel="stylesheet" href="{{ASSETS}}/fiche.css">
+<script src="{{ASSETS}}/katex/katex.min.js"></script>
+<script src="{{ASSETS}}/katex/auto-render.min.js"></script>
+<script src="{{ASSETS}}/fiche.js"></script>
+</head>
+<body>
+
+<!-- =================== PAGE 1 : Définitions | Formules + Méthode + Valeurs =================== -->
+<section class="page">
+
+  <header class="entete">
+    <h1>Fiche de révision chapitre 3 :</h1>
+    <h2>Les ondes mécaniques</h2>
+  </header>
+
+  <div class="rangee grow">
+
+    <!-- Colonne gauche : DÉFINITIONS (un seul grand cadre) -->
+    <div class="cadre repartis" style="flex: 0 0 43%;">
+      <div class="titre vert" style="margin-bottom:0">Définitions :</div>
+
+      <div class="terme">Une onde mécanique progressive :</div>
+      <p class="def">Une onde qui se propage dans un milieu matériel avec un transport d’énergie mais sans transport de matière.</p>
+
+      <div class="terme">Onde longitudinale :</div>
+      <p class="def">Onde dont la propagation est dans la même direction que celle de la perturbation.</p>
+      <!-- Figure : ressort -->
+      <svg class="fig" viewBox="0 0 200 78" width="85%">
+        <rect width="200" height="78" fill="#c9dfe2" stroke="#9db" />
+        <g stroke="#333" stroke-width="1.6" fill="none">
+          <path d="M20 40 h160" stroke-width="0" />
+          <!-- spires -->
+          <g id="spires">
+            <path d="M30 28 v24 M36 28 v24 M42 28 v24 M48 28 v24 M54 28 v24 M60 28 v24" />
+            <path d="M78 28 v24 M96 28 v24 M114 28 v24 M132 28 v24 M150 28 v24 M168 28 v24" />
+          </g>
+        </g>
+        <path d="M24 40 h12" stroke="#c33" stroke-width="3" />
+        <g font-size="6.5" fill="#111"><text x="112" y="10">Direction (et sens)</text><text x="112" y="17">de propagation</text>
+          <text x="22" y="68">Direction</text><text x="22" y="75">de la perturbation</text></g>
+        <path d="M100 22 H180" stroke="#2a4d9a" stroke-width="1.4" /><path d="M180 22 l-5 -3 v6 z" fill="#2a4d9a"/>
+        <path d="M70 58 H20" stroke="#222" stroke-width="1.2" /><path d="M20 58 l5 -3 v6 z" fill="#222"/>
+      </svg>
+
+      <div class="terme">Onde transversale :</div>
+      <p class="def">Onde dont la propagation est perpendiculaire à celle de la perturbation.</p>
+      <!-- Figure : corde -->
+      <svg class="fig" viewBox="0 0 200 60" width="85%">
+        <rect width="200" height="60" fill="#c9dfe2" stroke="#9db" />
+        <path d="M10 38 H70 C78 38 80 24 90 24 C100 24 102 38 112 38 H190" stroke="#a87b2c" stroke-width="3.2" fill="none" />
+        <path d="M110 16 H185" stroke="#2a4d9a" stroke-width="1.4"/><path d="M185 16 l-5 -3 v6 z" fill="#2a4d9a"/>
+        <g font-size="6.5"><text x="112" y="10">Direction (et sens)</text><text x="112" y="22" dy="-1" fill="none"></text>
+          <text x="112" y="46">de propagation</text><text x="18" y="53">Direction de la perturbation</text></g>
+        <path d="M90 42 V28" stroke="#222" stroke-width="1.2"/><path d="M90 28 l-3 5 h6 z" fill="#222"/>
+      </svg>
+
+      <div class="terme">Onde sinusoïdale périodique :</div>
+      <p class="def">Onde dont la forme est une sinusoïde et dont le motif se répète à intervalles réguliers et de façon identique.</p>
+
+      <div class="terme">Une période temporelle :</div>
+      <p class="def">Elle représente le plus petit intervalle qui sépare deux perturbations identiques. Elle se note T et s’exprime en seconde.</p>
+
+      <div class="terme">La longueur d’onde :</div>
+      <p class="def">C’est la plus petite distance qui sépare deux points en phase soit la distance d’une période. Elle se note λ et s’exprime en mètre.</p>
+      <!-- Figure : onde + longueur d'onde -->
+      <svg class="fig" viewBox="0 0 200 70" width="90%">
+        <rect width="200" height="70" fill="#fff"/>
+        <path d="M5 34 q12.5 -14 25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0" stroke="#555" stroke-width="1.4" fill="none"/>
+        <path d="M30 14 v40 M80 14 v40" stroke="#777" stroke-dasharray="2 2" stroke-width=".8"/>
+        <path d="M30 18 H80" stroke="#c33" stroke-width="1.2"/><path d="M30 18 l4 -2.5 v5 z M80 18 l-4 -2.5 v5 z" fill="#c33"/>
+        <text x="52" y="13" font-size="9" fill="#c33" font-weight="700">λ</text>
+        <text x="4" y="66" font-size="6" fill="#444">Une onde progressive sinusoïdale : λ = distance entre deux crêtes</text>
+      </svg>
+    </div>
+
+    <!-- Colonne droite -->
+    <div class="col" style="flex: 1 1 0;">
+
+      <!-- LES FORMULES -->
+      <div class="cadre etire" style="flex-grow:1.35;">
+        <div class="titre rose">Les formules :</div>
+
+        <div class="ligne-formule">
+          <div class="encadre rouge" style="flex: 0 0 52%;">
+            <div class="formule grande">$v=\dfrac{d}{\tau}$</div>
+            <div class="annotation">distance en m · célérité en m·s⁻¹ · retard en s</div>
+          </div>
+          <div class="legende">avec <b class="rouge">τ = t<sub>2</sub> – t<sub>1</sub></b><br>avec t<sub>2</sub> &gt; t<sub>1</sub></div>
+        </div>
+
+        <div class="ligne-formule">
+          <div class="legende" style="flex:0 0 24%;">La fréquence (Hz)<br><span style="color:#555">La période (s)</span></div>
+          <div class="formule" style="flex:1;">$f=\dfrac{1}{T}$</div>
+          <svg viewBox="0 0 90 80" width="26%">
+            <path d="M45 4 L88 76 H2 Z" fill="#fff" stroke="#1d59d6" stroke-width="2.2"/>
+            <path d="M16 52 H74 M45 52 V76" stroke="#1d59d6" stroke-width="2.2"/>
+            <text x="45" y="45" text-anchor="middle" font-size="22" font-weight="800">1</text>
+            <text x="28" y="72" text-anchor="middle" font-size="20" font-weight="800">f</text>
+            <text x="62" y="72" text-anchor="middle" font-size="20" font-weight="800">T</text>
+          </svg>
+        </div>
+
+        <div class="ligne-formule" style="justify-content: space-around;">
+          <div class="formule grande" style="flex:0 0 auto;">$\lambda = v\times T$</div>
+          <div class="formule grande" style="flex:0 0 auto;">$\lambda=\dfrac{v}{f}$</div>
+        </div>
+        <div class="annotation" style="text-align:center;">λ : longueur d’onde (m) · v : vitesse de l’onde dans le milieu (m·s⁻¹) · T : période (s) · f : fréquence (Hz)</div>
+      </div>
+
+      <!-- MÉTHODE -->
+      <div class="cadre etire" style="flex-grow:.8;">
+        <div class="titre bleu" style="font-size:14pt;">Méthode pour calculer une période :</div>
+        <div style="display:flex; align-items:center; gap:3mm;">
+          <p class="def" style="flex: 0 0 38%; margin:0;">Très important : il faut repérer le motif qui se répète puis en prendre au moins 3 pour gagner en précision.</p>
+          <!-- Figure : signal sinusoïdal, 4T -->
+          <svg viewBox="0 0 150 80" style="flex:1;" width="60%">
+            <text x="2" y="8" font-size="6.5" fill="#1c14cd" font-weight="700">Amplitude</text>
+            <path d="M12 12 V68 H140" stroke="#333" stroke-width=".8" fill="none"/>
+            <path d="M12 40 q4 -22 8 0 t8 0 t8 0 t8 0 t8 0 t8 0 t8 0 t8 0 t8 0 t8 0 t8 0 t8 0 t8 0 t8 0 t8 0 t8 0" stroke="#d33" stroke-width="1.2" fill="none"/>
+            <path d="M44 18 H92" stroke="#c33" stroke-width="1"/><path d="M44 18 l3 -2 v4 z M92 18 l-3 -2 v4 z" fill="#c33"/>
+            <text x="64" y="14" font-size="8" fill="#c33" font-weight="800">4 T</text>
+            <path d="M44 16 V68 M92 16 V68" stroke="#777" stroke-dasharray="2 2" stroke-width=".6"/>
+            <g font-size="6" fill="#333" text-anchor="middle"><text x="12" y="75">0</text><text x="44" y="75">6</text><text x="68" y="75">12</text><text x="92" y="75">18</text><text x="116" y="75">24</text></g>
+            <text x="118" y="64" font-size="5.5" fill="#1c14cd">Temps (ms)</text>
+          </svg>
+        </div>
+      </div>
+
+      <!-- VALEURS À CONNAÎTRE -->
+      <div class="cadre etire" style="flex-grow:1;">
+        <div class="titre orange" style="margin-bottom:0">Les valeurs à connaître :</div>
+
+        <div class="valeur"><svg class="pointe" viewBox="0 0 36 20"><path d="M2 8 h20 v-6 l12 8 -12 8 v-6 H2 z" fill="#fff" stroke="#111" stroke-width="1.6"/></svg>
+          <div class="txt">La célérité de la lumière dans le vide :<br><span style="display:block;text-align:center;">$c = 3{,}00\times10^{8}\ \mathrm{m\cdot s^{-1}}$</span></div></div>
+        <div class="valeur"><svg class="pointe" viewBox="0 0 36 20"><path d="M2 8 h20 v-6 l12 8 -12 8 v-6 H2 z" fill="#fff" stroke="#111" stroke-width="1.6"/></svg>
+          <div class="txt">Le domaine du visible : 400 nm ≤ λ ≤ 800 nm</div></div>
+        <div class="valeur"><svg class="pointe" viewBox="0 0 36 20"><path d="M2 8 h20 v-6 l12 8 -12 8 v-6 H2 z" fill="#fff" stroke="#111" stroke-width="1.6"/></svg>
+          <div class="txt">La constante de Planck : $h = 6{,}63\times10^{-34}\ \mathrm{J\cdot s}$</div></div>
+        <div class="valeur"><svg class="pointe" viewBox="0 0 36 20"><path d="M2 8 h20 v-6 l12 8 -12 8 v-6 H2 z" fill="#fff" stroke="#111" stroke-width="1.6"/></svg>
+          <div class="txt">$1\ \mathrm{eV} = 1{,}60\times10^{-19}\ \mathrm{J}$</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =================== PAGE 2 : Dualité onde/particule =================== -->
+<section class="page">
+  <header class="entete mini"><h1>La dualité onde/particule :</h1></header>
+
+  <div class="rangee" style="align-items: stretch; flex: 0 0 auto;">
+    <div class="cadre" style="flex: 1 1 0;">
+      <div class="titre orange">Le modèle ondulatoire :</div>
+      <ul class="puces">
+        <li>La lumière est définie comme une onde électromagnétique.</li>
+        <li>Cette onde est caractérisée par sa période temporelle T ainsi que sa période spatiale λ et se propage dans le vide et d’autres milieux. Elle est composée d’un champ magnétique et d’un champ électrique qui sont orthogonaux.</li>
+        <li>On utilise le symbole ν pour parler de fréquence.</li>
+        <li>Ce modèle explique le phénomène de propagation de l’onde et celui de la formation d’une image, la réfraction/réflexion.</li>
+      </ul>
+      <div class="encadre orange" style="margin-top: 4mm;">
+        <div class="nom">Relation entre la longueur d’onde et la fréquence</div>
+        <div class="formule grande">$\nu=\dfrac{c}{\lambda}$</div>
+        <div class="annotation">ν en hertz (Hz) · c = 3,0×10⁸ m/s (célérité dans le vide) · λ en mètre (m)</div>
+      </div>
+    </div>
+
+    <div class="cadre" style="flex: 1 1 0;">
+      <div class="titre rose">Le modèle particulaire :</div>
+      <ul class="puces">
+        <li>L’énergie de la lumière est transportée par des particules appelées : photons.</li>
+        <li>Un atome est quantifié avec des valeurs caractéristiques que l’on retrouve sur le diagramme des niveaux d’énergie en eV.</li>
+        <li>Le niveau d’énergie le plus bas est l’état fondamental, appelé E0 ou E1 et les autres niveaux sont appelés des « états excités ».</li>
+        <li>Ce modèle explique les interactions de faibles énergies et l’effet photoélectrique.</li>
+      </ul>
+      <div class="encadre rose">
+        <div class="nom">Échange d’énergie matière–rayonnement</div>
+        <div class="formule">$|\Delta E| = |E_p - E_m| = h\cdot\nu = \dfrac{h\cdot c}{\lambda}$</div>
+        <div class="annotation">E en joule (J) · h = 6,63×10⁻³⁴ J·s · c = 3,0×10⁸ m·s⁻¹ · λ en mètre (m)</div>
+      </div>
+      <ul class="puces" style="margin-top:3mm;">
+        <li>L’absorption d’un photon se schématise par une flèche vers le haut. Le photon va vers un état plus énergétique.</li>
+        <li>L’émission d’un photon se schématise par une flèche vers le bas. Le photon va vers un état moins énergétique.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Spectre EM + diagramme d'énergie -->
+  <div class="cadre" style="display:flex; gap:3mm; align-items:center; flex: 1 1 0;">
+    <svg viewBox="0 0 300 120" style="flex: 1.45; width:60%; max-height:100%;">
+      <text x="4" y="12" font-size="9.5" font-weight="800" fill="#4f4fb3">Le spectre des ondes électromagnétiques</text>
+      <path d="M8 56 q6 -16 12 0 t12 0 t12 0 t12 0 t12 0 t12 0 t12 0 t11 0 t10 0 t9 0 t8 0 t7 0 t6 0 t5 0 t4.5 0 t4 0 t3.5 0 t3 0 t3 0 t2.5 0 t2.5 0 t2 0 t2 0 t2 0 t2 0 t2 0 t2 0" stroke="#e8884d" stroke-width="1.4" fill="none"/>
+      <g stroke="#555" stroke-width=".8"><path d="M8 78 H292"/></g>
+      <g font-size="5.5" fill="#222" text-anchor="middle">
+        <rect x="14" y="80" width="46" height="12" fill="#ddd" stroke="#888" stroke-width=".4"/><text x="37" y="88">ONDES RADIO</text>
+        <rect x="62" y="80" width="42" height="12" fill="#ddd" stroke="#888" stroke-width=".4"/><text x="83" y="88">MICRO-ONDES</text>
+        <rect x="106" y="80" width="46" height="12" fill="#ddd" stroke="#888" stroke-width=".4"/><text x="129" y="88">INFRAROUGE</text>
+        <rect x="156" y="80" width="26" height="12" fill="#ddd" stroke="#888" stroke-width=".4"/><text x="169" y="88">UV</text>
+        <rect x="184" y="80" width="46" height="12" fill="#ddd" stroke="#888" stroke-width=".4"/><text x="207" y="88">RAYONS X</text>
+        <rect x="232" y="80" width="56" height="12" fill="#ddd" stroke="#888" stroke-width=".4"/><text x="260" y="88">RAYONS GAMMA</text>
+      </g>
+      <defs><linearGradient id="vis" x1="0" x2="1"><stop offset="0" stop-color="#7a00d6"/><stop offset=".2" stop-color="#2a3cff"/><stop offset=".4" stop-color="#17c3c3"/><stop offset=".55" stop-color="#2fd12f"/><stop offset=".72" stop-color="#ffe600"/><stop offset=".85" stop-color="#ff8a00"/><stop offset="1" stop-color="#ff1a1a"/></linearGradient></defs>
+      <rect x="152" y="94" width="8" height="12" fill="url(#vis)" transform="rotate(0)"/>
+      <text x="156" y="113" font-size="5" text-anchor="middle" fill="#333">LUMIÈRE VISIBLE</text>
+      <g font-size="5" fill="#333" text-anchor="middle">
+        <text x="14" y="75">10³</text><text x="48" y="75">10⁻¹</text><text x="83" y="75">10⁻³</text><text x="118" y="75">10⁻⁵</text><text x="156" y="75">10⁻⁷</text><text x="195" y="75">10⁻⁹</text><text x="232" y="75">10⁻¹¹</text><text x="262" y="75">10⁻¹³</text>
+        <text x="292" y="68" text-anchor="end" font-size="4.8">Longueur d’onde λ (m)</text>
+      </g>
+      <g font-size="5" fill="#333" text-anchor="middle"><path d="M8 100 H140" stroke="#555" stroke-width=".6"/>
+        <text x="20" y="108">10⁴</text><text x="44" y="108">10⁸</text><text x="70" y="108">10¹⁰</text><text x="98" y="108">10¹²</text><text x="126" y="108">10¹⁴</text></g>
+      <text x="8" y="117" font-size="4.8" fill="#333">Fréquence (Hz)</text>
+    </svg>
+
+    <svg viewBox="0 0 190 125" style="flex: 1; width:40%; max-height:100%;">
+      <text x="8" y="8" font-size="7" fill="#333">E (en eV)</text>
+      <path d="M26 10 V118" stroke="#333" stroke-width=".9"/><path d="M26 10 l-2.5 5 h5 z" fill="#333"/>
+      <g stroke="#777" stroke-width=".8">
+        <path d="M26 112 H146"/><path d="M26 82 H146"/><path d="M26 50 H146"/><path d="M26 30 H146"/><path d="M26 22 H146"/>
+      </g>
+      <g font-size="7" fill="#333"><text x="8" y="114">E₀</text><text x="8" y="84">E₁</text><text x="8" y="52">E₂</text><text x="8" y="32">E₃</text><text x="8" y="24">E∞</text></g>
+      <path d="M62 52 V110" stroke="#d11a6a" stroke-width="1.5"/><path d="M62 110 l-3 -6 h6 z" fill="#d11a6a"/>
+      <text x="40" y="82" font-size="7" fill="#d11a6a" transform="rotate(-90 52 82)" text-anchor="middle">émission</text>
+      <path d="M100 110 V52" stroke="#1d7fd1" stroke-width="1.5"/><path d="M100 52 l-3 6 h6 z" fill="#1d7fd1"/>
+      <text x="104" y="92" font-size="7" fill="#1d7fd1">absorption</text>
+      <path d="M146 108 V22" stroke="#1aa0b5" stroke-width="1"/>
+      <text x="136" y="112" font-size="6.5" fill="#1aa0b5" text-anchor="end" dy="-2" opacity="0"></text>
+      <text x="150" y="62" font-size="6.5" fill="#1aa0b5">états</text><text x="150" y="70" font-size="6.5" fill="#1aa0b5">excités</text>
+      <text x="150" y="116" font-size="6" fill="#1aa0b5">état</text><text x="150" y="123" font-size="6" fill="#1aa0b5">fondamental</text>
+    </svg>
+  </div>
+
+  <!-- Spectres -->
+  <div class="cadre" style="display:flex; gap:3.5mm; align-items:center; flex: .8 1 0;">
+    <div style="flex: 0 0 31%;">
+      <svg viewBox="0 0 120 86" style="display:block;" width="100%">
+        <rect x="0" y="0" width="120" height="26" fill="#000"/>
+        <g><rect x="14" y="0" width="2" height="26" fill="#ff3b30"/><rect x="62" y="0" width="2" height="26" fill="#3a6bff"/><rect x="72" y="0" width="2" height="26" fill="#4a3aff"/><rect x="88" y="0" width="2" height="26" fill="#8a2be2"/></g>
+        <text x="0" y="36" font-size="6.8" fill="#222">Spectre d’émission de l’hydrogène</text>
+        <defs><linearGradient id="arc" x1="0" x2="1"><stop offset="0" stop-color="#ff0000"/><stop offset=".2" stop-color="#ffa500"/><stop offset=".38" stop-color="#ffff00"/><stop offset=".55" stop-color="#00c800"/><stop offset=".72" stop-color="#00b7ff"/><stop offset=".86" stop-color="#2a2aff"/><stop offset="1" stop-color="#7a00d6"/></linearGradient></defs>
+        <rect x="0" y="46" width="120" height="26" fill="url(#arc)"/>
+        <g fill="#000"><rect x="14" y="46" width="2" height="26"/><rect x="62" y="46" width="2" height="26"/><rect x="72" y="46" width="2" height="26"/><rect x="88" y="46" width="2" height="26"/></g>
+        <text x="0" y="82" font-size="6.8" fill="#222">Spectre d’absorption de l’hydrogène</text>
+      </svg>
+    </div>
+    <div style="flex:1;">
+      <ul class="puces" style="margin:0;">
+        <li style="margin-bottom:2.5mm;">Les spectres d’émission : Un fond noir et des raies colorées. Chaque émission correspond à un photon.</li>
+        <li style="margin-bottom:2.5mm;">Les spectres d’absorption : Un fond coloré et des raies noires. Chaque absorption correspond à un photon dont la valeur est la même que la même raie colorée.</li>
+        <li style="margin-bottom:0; display:flex; align-items:center; gap:3mm;">Pour calculer la longueur d’onde d’une raie : <span class="formule" style="margin:0;">$\lambda=\dfrac{h\times c}{|E_f-E_i|}$</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>
